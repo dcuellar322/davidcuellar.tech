@@ -16,6 +16,9 @@ DavidOS: Systems in Motion is a production-ready personal landing page for David
 
 ## Local Development
 
+Use Node.js 22.23.4 from `.node-version`, or a patched supported release
+(24.22.1+ or 26.12.1+). These floors include the CVE-2026-111497 Brotli fix.
+
 ```bash
 pnpm install
 pnpm dev
@@ -45,7 +48,7 @@ Recommended production settings:
 
 - Build command: `pnpm build`
 - Output directory: `dist`
-- Node version: current LTS
+- Node version: 22.23.4 (or a newer patched supported release)
 - Install command: `pnpm install --frozen-lockfile` after `pnpm-lock.yaml` is committed
 
 ## Content Editing Guide
