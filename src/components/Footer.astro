@@ -38,6 +38,17 @@ const currentYear = new Date().getFullYear();
   </div>
   <div class="container footer-bottom">
     <span>DavidOS: Systems in Motion</span>
+    <a class="footer-badge" href="https://arewesecured.com/verify/davidcuellar.tech">
+      <img
+        src="https://arewesecured.com/b/davidcuellar.tech.svg?style=compact"
+        alt="Post-quantum status of davidcuellar.tech from AreWeSecured"
+        width="166"
+        height="22"
+        loading="lazy"
+        decoding="async"
+        referrerpolicy="no-referrer"
+      />
+    </a>
     <span>&copy; <span data-current-year>{currentYear}</span> Cuellar Labs LLC</span>
   </div>
 </footer>
@@ -141,7 +152,9 @@ const currentYear = new Date().getFullYear();
 
   .footer-bottom {
     display: flex;
+    align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
     gap: 1rem;
     margin-top: 0;
     border-top: 1px solid rgba(255, 255, 255, 0.08);
@@ -151,11 +164,21 @@ const currentYear = new Date().getFullYear();
     font-weight: 750;
   }
 
+  .footer-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+  }
+
   @media (max-width: 760px) {
     .footer-grid,
     .footer-bottom {
       grid-template-columns: 1fr;
       flex-direction: column;
+    }
+
+    .footer-bottom {
+      align-items: flex-start;
     }
   }
 </style>
